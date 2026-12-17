@@ -1,0 +1,28 @@
+# IVI ECU – Threat Analysis and Risk Assessment (TARA)
+
+## Project Overview
+This project focuses on understanding the cybersecurity aspects of an In-Vehicle Infotainment (IVI) Electronic Control Unit (ECU) in modern automotive systems. The assignment introduces the application of the TARA methodology to identify potential cybersecurity threats, analyze their impact and understand possible attack scenarios.
+
+## Objectives
+- Understand IVI ECU functionality and its role in the vehicle.
+- Study IVI features, interfaces and communication dependencies.
+- Identify assets and potential attack surfaces.
+- Understand damage scenarios and threat scenarios.
+- Explore the TARA methodology aligned with ISO/SAE 21434.
+- Understand how cybersecurity risks can lead to cybersecurity goals and requirements.
+
+## Scope of Study
+- IVI ECU functional analysis.
+- Asset and interface identification.
+- Potential cybersecurity threats.
+- Impact analysis concepts.
+- Attack-path identification.
+- Cybersecurity risk assessment methodology.
+
+## Key Learning Outcomes
+- Developed an understanding of IVI ECU architecture and functionality.
+- Learned how ECU functions and external interfaces contribute to the attack surface.
+- Gained introductory experience with automotive cybersecurity risk assessment.
+- Understood the relationship between assets, damage scenarios, threat scenarios and cybersecurity goals.
+
+## Standards and Concepts
